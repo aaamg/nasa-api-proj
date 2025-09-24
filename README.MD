@@ -131,6 +131,7 @@ Simple documentation page with link to schema. Import `openapi.json` into [Swagg
 - I am happy with the frontend, it's very simple (outside of the CSS, but usually I work with a designer & figma so I let claude spin something fun up at my direction) -- would have liked to maybe add redux just to show I can use it, but it was overkill for this simple app + time constraints.
 - I would have liked to use more TS features but I felt a bit strapped for time so defaulted to more simple JS. 
 - I would probably add some photos of asteroids or something fun to the frontend if I had more time too. Just to spice it up.
+- Adding swagger for docs would have been nice too.
 
 ---
 
