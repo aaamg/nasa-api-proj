@@ -1,5 +1,7 @@
 # React + TypeScript + Vite
 
+Please use main readme at the root of the project for overall project info!!
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
