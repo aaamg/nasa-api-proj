@@ -126,9 +126,11 @@ Simple documentation page with link to schema. Import `openapi.json` into [Swagg
 ---
 
 ## 🛠 Developer Notes
-- **Fallback API Key:** If no `API_KEY` is in your `.env`, app uses NASA’s `DEMO_KEY` (heavily rate‑limited ⚠️).  
-- Would have loved to add more middlewares, tests, and CI/CD if time permitted. 
-
+- **Fallback API Key:** If no `API_KEY` is in your `.env`, app uses NASA’s `DEMO_KEY` (heavily rate‑limited ⚠️). Just want to reiterate that over and over.
+- For the backend, I would have loved to add more middleware, error handling, tests, and CI/CD if time permitted -- also cacheing responses from NASA to avoid rate limits. Didnt have the time for that though. I would have used redis!
+- I am happy with the frontend, it's very simple (outside of the CSS, but usually I work with a designer & figma so I let claude spin something fun up at my direction) -- would have liked to maybe add redux just to show I can use it, but it was overkill for this simple app + time constraints.
+- I would have liked to use more TS features but I felt a bit strapped for time so defaulted to more simple JS. 
+- I would probably add some photos of asteroids or something fun to the frontend if I had more time too. Just to spice it up.
 
 ---
 
